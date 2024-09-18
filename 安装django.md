@@ -1,6 +1,5 @@
 Welcome to the django wiki!
 
-# 安装django
 ubuntu-22
 /home/simon/django
 
