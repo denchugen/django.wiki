@@ -6,4 +6,7 @@ ubuntu-22
 2. sudo apt install git
 3. git clone https://github.com/denchugen/django
 4. simon@simon-virtual-machine:/bin$ sudo ln -s python3 pyhton
+5. sudo apt install python3.10-venv
+6. python3 -m venv ~/.virtualenvs/djangodev
+7. 
 
