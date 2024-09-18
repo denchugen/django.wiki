@@ -1,4 +1,6 @@
 Welcome to the django wiki!
+
+# 安装django
 ubuntu-22
 /home/simon/django
 
@@ -9,4 +11,4 @@ ubuntu-22
 5. sudo apt install python3.10-venv
 6. python3 -m venv ~/.virtualenvs/djangodev
 7. 激活虚拟环境source ~/.virtualenvs/djangodev/bin/activate   （OR：  . ~/.virtualenvs/djangodev/bin/activate）
-9. 
+9. (djangodev) simon@simon-virtual-machine:~/django$ python -m pip install Django
