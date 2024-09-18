@@ -12,3 +12,4 @@ ubuntu-22
 6. python3 -m venv ~/.virtualenvs/djangodev
 7. 激活虚拟环境source ~/.virtualenvs/djangodev/bin/activate   （OR：  . ~/.virtualenvs/djangodev/bin/activate）
 9. (djangodev) simon@simon-virtual-machine:~/django$ python -m pip install Django
+1. https://docs.djangoproject.com/zh-hans/5.1/intro/tutorial01/
