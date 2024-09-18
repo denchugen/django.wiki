@@ -2,6 +2,6 @@ Welcome to the django wiki!
 ubuntu-22
 /home/simon/django
 
-1. 在geihub上建立一个django的副本 https://github.com/django/django/fork
+1. 在geihub上建立一个django的副本 https://github.com/django/django/fork （https://docs.djangoproject.com/zh-hans/5.1/intro/contributing/）
 2. sudo apt install git
 3. git clone https://github.com/denchugen/django
